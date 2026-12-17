@@ -1,0 +1,200 @@
+# Godot auto generated files
+*.gen.*
+.godot/
+
+# Ignore the releases folder
+releases/
+
+# Ignore any 'addons' folder anywhere in the repository recursively...
+addons/
+# ...except the vendored GUT test framework (the test runner needs it in a
+# fresh clone). The built plugin binaries stay ignored.
+!test_project/addons/
+test_project/addons/*
+!test_project/addons/gut/
+
+# Ignore the top-level bin folder
+/bin/
+
+# Ignore all bin folders inside test_project
+/test_project/**/bin/
+
+# Ignore custom.py
+custom.py
+
+# Ignore generated compile_commands.json
+compile_commands.json
+
+# Ignore files generated for documentation
+/gen/
+
+# Ignore license files inside addons (an unzipped release zip brings its own); the test
+# project's own test_project/LICENSE ships in the test project zip.
+test_project/addons/**/LICENSE*
+# ...but GUT's MIT license ships with GUT (its notice must stay with the code).
+!test_project/addons/gut/LICENSE.md
+
+# Test runs (tools/run_tests.py --report, sanitizer objects, probes)
+test_project/test_results/
+# Exports (python setup.py export-web)
+test_project/export/
+
+# The selected Godot, linked for the editor debug configurations (python setup.py link-godot)
+.godot-bin/
+
+# Backups of files python setup.py update-template replaced
+.template_backup/
+
+# Binaries
+*.o
+*.os
+*.so
+*.obj
+*.bc
+*.pyc
+*.dblite
+*.pdb
+*.lib
+*.config
+*.creator
+*.creator.user
+*.files
+*.includes
+*.idb
+*.exp
+
+# Additional binaries
+*.a              # Static libraries (Linux/macOS)
+*.la             # libtool archives
+*.lo             # libtool objects
+*.dll            # Windows dynamic libraries
+*.dylib          # macOS dynamic libraries
+*.exe            # Windows executables
+*.out            # Common output file
+*.app            # macOS applications
+*.bin            # Raw binaries
+*.elf            # Executable and Linkable Format
+*.hex            # Intel HEX files (embedded)
+*.map            # Linker map files
+*.wasm           # WebAssembly modules
+*.mod            # Fortran/C++ modules
+*.sav            # Saved states (e.g., from emulators or tools)
+*.d              # Dependency files (e.g., from `-MD` in GCC)
+
+# Other stuff
+*.log
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# macOS Finder
+.DS_Store
+
+# JetBrains CLion / IntelliJ / Rider
+.idea/
+*.iml
+*.ipr
+*.iws
+cmake-build-*/
+
+# KDevelop
+.kdev4/
+.kdevduchain/
+.kdev_include_paths
+.kdevses
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Visual Studio (Community/Pro/Enterprise)
+*.sln
+*.suo
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.ncb
+*.sdf
+*.opensdf
+*.vc.db
+*.ipch
+*.obj
+*.log
+*.tlog/
+*.idb
+*.pch
+*.pdb
+*.res
+*.exp
+*.dll
+*.lib
+Debug/
+Release/
+x64/
+*.vspscc
+*.vssscc
+*.user
+*.cache/
+.vs/
+
+# Visual Studio Code CodeSpaces
+.code-workspace
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+*.cmake
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+*.workspace
+
+# Eclipse CDT
+.project
+.cproject
+.settings/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Qt Creator
+*.pro.user*
+*.qbs.user*
+*.pro.user
+*.qmake.stash
+*.autosave
+
+# Other backup/temp/editor junk
+*.bak
+*.tmp
+*~
+*.swp
+*.swo
+*.orig
+*.old
+*.log
+
+# Claude Code: personal settings stay local; .claude/skills/ is shared
+.claude/settings.local.json
+
+# CI: the SCons cache folder and its usage list (tools/ci_build.py)
+.scons-cache*
+
+# This machine's Godot paths (tools/config_manager.py): never committed
+tools/config.local.json
+/load_check/
