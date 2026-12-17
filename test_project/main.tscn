@@ -4,3 +4,5 @@
 
 [node name="Main" type="Node2D" unique_id=2124938054]
 script = ExtResource("1_ig7tw")
+
+[node name="Player" type="Node2D" parent="." unique_id=418859940]
