@@ -23,7 +23,7 @@ void HealthComponent::_bind_methods()
             Variant::INT, 
             "max_health", 
             PROPERTY_HINT_RANGE, 
-            "0,INT_MAX,1"
+            "1,2147483647,1"
         ), 
         "override_max_health", 
         "get_max_health"
@@ -45,16 +45,6 @@ void HealthComponent::_bind_methods()
 
 int HealthComponent::get_max_health() const
 {
-    if (max_health < 1) {
-        gdextension_interface::print_error(
-            "HealthComponent.max_health has not been initialized.",
-            "HealthComponent.get_max_health()",
-            "Godot-Component-System/src/health_component.cpp",
-            23,
-            true
-        );
-        return -1;
-    }
     return max_health;
 }
 

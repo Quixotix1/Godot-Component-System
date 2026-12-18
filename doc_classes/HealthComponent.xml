@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="HealthComponent" inherits="RefCounted" api_type="extension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/godotengine/godot/master/doc/class.xsd">
+	<brief_description>
+	</brief_description>
+	<description>
+	A component that allows the user to manage health for individual objects.
+	</description>
+	<tutorials>
+	</tutorials>
+	<methods>
+		<method name="recover_damage">
+			<return type="void" />
+			<param index="0" name="amount" type="int" />
+			<description>
+			Increases current_health by the input amount. Input should be strictly greater than zero.
+			</description>
+		</method>
+		<method name="revive">
+			<return type="void" />
+			<param index="0" name="revived_health" type="int" />
+			<description>
+			Revives a HealthComponent when it is dead and sets its current_health up to revived_health.
+			</description>
+		</method>
+		<method name="set_max_health">
+			<return type="void" />
+			<param index="0" name="health" type="int" />
+			<param index="1" name="also_set_current_health" type="bool" />
+			<description>
+			Sets max_health (and optionally sets current_health). Input health should be strictly greater than zero.
+			</description>
+		</method>
+		<method name="take_damage">
+			<return type="void" />
+			<param index="0" name="amount" type="int" />
+			<description>
+			Decreases current_health by the input amount. Input should be strictly greater than zero.
+			</description>
+		</method>
+	</methods>
+	<members>
+		<member name="max_health" type="int" setter="set_max_health" getter="get_max_health" default="-1">
+		</member>
+		<description>
+		The maximum health that a HealthComponent can reach.
+		</description>
+	</members>
+	<signals>
+		<signal name="dead">
+			<description>
+			Called when the HealthComponent's current_health reaches zero.
+			</description>
+		</signal>
+		<signal name="recovered_damage">
+			<param index="0" name="remaining_health" type="int" />
+			<description>
+			Called when the HealthComponent's recover_damage function is called.
+			</description>
+		</signal>
+		<signal name="took_damage">
+			<param index="0" name="remaining_health" type="int" />
+			<description>
+			Called when the HealthComponent's take_damage function is called.
+			</description>
+		</signal>
+	</signals>
+</class>
