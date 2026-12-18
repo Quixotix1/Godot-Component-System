@@ -41,9 +41,6 @@
 	<members>
 		<member name="max_health" type="int" setter="set_max_health" getter="get_max_health" default="-1">
 		</member>
-		<description>
-		The maximum health that a HealthComponent can reach.
-		</description>
 	</members>
 	<signals>
 		<signal name="dead">
